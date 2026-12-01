@@ -6,8 +6,13 @@
 ## Architecture
 
 - [C4 System Architecture & Container Diagrams](c4-architecture) — Level 1 system context and Level 2 container topology.
+- [As-Built Design Patterns Blueprint (Epics 1–7)](design-patterns-blueprint) — GoF, Java 21, Hexagonal, and Epic 7 resilience pattern catalog.
 - [Kafka Partitioning & Event Ordering Strategy](kafka-partitioning-and-ordering) — Topic topology, `callId` partition keys, and sequential consumption.
 - [Netty Event-Loop Concurrency & Memory Safety](netty-event-loop-concurrency) — Non-blocking I/O, Virtual Thread offloading, and off-heap `ByteBuf` lifecycle.
+
+## Benchmarks
+
+- [Load Test Results & SLO Compliance Report](load-test-results) — Measured Gatling throughput, latency percentiles, Netty direct memory, and Kafka lag profiles.
 
 ## Domain
 

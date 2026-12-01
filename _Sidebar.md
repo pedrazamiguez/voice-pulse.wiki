@@ -5,8 +5,13 @@
 ### Architecture
 
 - [C4 System Architecture & Container Diagrams](c4-architecture)
+- [As-Built Design Patterns Blueprint (Epics 1–7)](design-patterns-blueprint)
 - [Kafka Partitioning & Event Ordering Strategy](kafka-partitioning-and-ordering)
 - [Netty Event-Loop Concurrency & Memory Safety](netty-event-loop-concurrency)
+
+### Benchmarks
+
+- [Load Test Results & SLO Compliance Report](load-test-results)
 
 ### Domain
 
