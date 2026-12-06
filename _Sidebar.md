@@ -22,6 +22,7 @@
 ### Engineering
 
 - [Automated CHANGELOG.md Maintenance](changelog-automation)
+- [Live Voice Demo Guide](live-demo-guide)
 - [Operational Metrics, SLIs & SLOs](metrics-and-slos)
 - [Engineering Quality Gates](quality-gates)
 - [Release Pipeline & Branch Lifecycle](release-pipeline)

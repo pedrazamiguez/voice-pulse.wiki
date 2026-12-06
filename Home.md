@@ -23,6 +23,7 @@
 ## Engineering
 
 - [Automated CHANGELOG.md Maintenance](changelog-automation) — Keep a Changelog 1.1.0 & SemVer 2.0.0 automation on issue close.
+- [Live Voice Demo Guide](live-demo-guide) — Turnkey `make demo` setup, sample PNR walkthrough, and barge-in verification.
 - [Operational Metrics, SLIs & SLOs](metrics-and-slos) — Telemetry catalog, latency budgets, and service level objectives.
 - [Engineering Quality Gates](quality-gates) — ArchUnit boundaries, 600-line ceiling, Spotless, and SpotBugs checks.
 - [Release Pipeline & Branch Lifecycle](release-pipeline) — GitFlow branch invariants, release tagging, and `main`-to-`develop` sync.
